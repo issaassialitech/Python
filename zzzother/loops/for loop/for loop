@@ -1,0 +1,7 @@
+# for loop example in cybersecurity 
+
+failed_logins = ["Ali", "Omar", "Daniel", "Ali"]
+
+
+for username in failed_logins:
+    print("failed login detected", username)

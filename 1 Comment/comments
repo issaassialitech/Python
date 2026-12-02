@@ -1,0 +1,25 @@
+#comments
+
+#there is 4 types of comments
+
+# 1 one line comment just like this 
+
+# 2 multi line comment 
+# just 
+# like
+# this
+
+
+print("hi") # 3 inline comment just like this
+
+# 4 print("hi world") just like this we add that hash to disbale the code 
+
+
+# and for disbaling a multi line of codes we will use control + /
+# and for undo we will do the same command
+
+
+
+# print("Hello")
+# print("World")
+# name = input("Your name: ")
